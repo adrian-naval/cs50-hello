@@ -1,11 +1,8 @@
+#include <cs50.h>
 #include <stdio.h>
 
-int main() {
-    printf("What's your name?\n");
-
-    char str[6];
-    scanf("%s",str);
-
-    printf("%s",str);
-    return 0;
+int main(void)
+{
+    string name = get_string("What's your name? ");
+    printf("hello, %s\n", name);
 }
